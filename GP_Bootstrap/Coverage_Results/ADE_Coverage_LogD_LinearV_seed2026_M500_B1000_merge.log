@@ -1,0 +1,38 @@
+Loading completed part files...
+
+--------------------------------------------
+MERGED PDE coverage summary: ψ = (log D, v)
+--------------------------------------------
+Successful outer datasets = 500
+Bootstrap replicates/outer = 1000
+Total outer attempts      = 501
+Discarded outer datasets  = 1
+True parameter            = [1.0, 0.2]
+Mean outer estimate       = [0.6673165615103778, 0.19318948816802517]
+Outer bias                = [-0.33268343848962223, -0.0068105118319748414]
+Outer SD                  = [0.09212122607188189, 0.005739934684879968]
+Mean bootstrap SD         = [0.06965642497305952, 0.006282923595231225]
+Bootstrap SD / outer SD   = [0.7561387092124332, 1.0945984475714658]
+Bootstrap retry fraction  = 0.029258
+
+Hybrid parameter scale (log D, v):
+True transformed parameter = [0.0, 0.2]
+Mean transformed estimate  = [-0.41544343905256376, 0.19318948816802517]
+Transformed-scale bias     = [-0.41544343905256376, -0.0068105118319748414]
+Transformed-scale SD       = [0.15550822345185442, 0.005739934684879968]
+Mean bootstrap transformed SD = [0.17401065004859356, 0.006282923595231225]
+Bootstrap / outer transformed SD = [1.1189803740666326, 1.0945984475714658]
+
+Internal KDE mass     Empirical coverage
+0.95                  0.976   (MCSE = 0.0068)
+0.955                  0.982   (MCSE = 0.0059)
+0.96                  0.984   (MCSE = 0.0056)
+0.965                  0.986   (MCSE = 0.0053)
+0.97                  0.986   (MCSE = 0.0053)
+0.975                  0.988   (MCSE = 0.0049)
+0.98                  0.988   (MCSE = 0.0049)
+0.985                  0.99   (MCSE = 0.0044)
+0.99                  0.99   (MCSE = 0.0044)
+0.995                  0.996   (MCSE = 0.0028)
+
+Merged final results saved to: ADE_Coverage_LogD_LinearV_seed2026_M500_B1000_final.jld2
